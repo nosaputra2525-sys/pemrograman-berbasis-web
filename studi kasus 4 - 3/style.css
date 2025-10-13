@@ -1,0 +1,23 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Tambahkan efek transisi pada link dan tombol */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Efek hover pada card */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Tambahan styling untuk hero image */
+.hero-img {
+  border: 4px solid white;
+  border-radius: 9999px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
